@@ -1,0 +1,16 @@
+Welcome to the PDjango_lerning wiki!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+</head>
+<body>
+<form method="post">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit"> Register </button>
+</form>
+</body>
+</html>
+
